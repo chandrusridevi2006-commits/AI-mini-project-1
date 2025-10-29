@@ -1,0 +1,5 @@
+
+{
+  "name": "Naive Bayes Spam Classifier",
+  "description": "An intelligent email classification system that automatically identifies and filters spam messages from legitimate (ham) emails using a simulation of the Naïve Bayes theorem powered by the Gemini API."
+}
